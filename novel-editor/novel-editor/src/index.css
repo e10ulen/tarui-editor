@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@reference "tailwindcss";
+
+:root {
+  --bg-paper: #fdfaf0;      /* 和紙のような薄茶 */
+  --text-main: #2d2d2d;
+  --accent: #8b5a2b;        /* 渋い茶 */
+  --border: #d2b48c;
+  font-family: "Yu Gothic", "Meiryo", "Noto Serif JP", serif;
+}
+
+body {
+  @apply bg-[var(--bg-paper)] text-[var(--text-main)] m-0;
+}
+
+.prose {
+  max-width: none;
+  font-size: 1.125rem;
+  line-height: 1.9;
+  letter-spacing: 0.05em;
+}
+
+/* 縦書きプレビュー強化 */
+.preview-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  direction: rtl;
+  padding: 4rem 2rem;
+  background: var(--bg-paper);
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.05);
+  border-left: 1px solid var(--border);
+}

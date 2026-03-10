@@ -2,10 +2,17 @@
 export default {
   content: [
     "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
+    "./src/**/*.{js,ts,jsx,tsx}",  // これが重要！ Reactファイル全部をスキャン
   ],
   theme: {
-    extend: {},
+    extend: {
+      colors: {
+        paper: '#fdfaf0',
+        ink: '#1a1a1a',
+        accent: '#8b4513',
+        border: '#d2b48c',
+      },
+    },
   },
   plugins: [],
 }

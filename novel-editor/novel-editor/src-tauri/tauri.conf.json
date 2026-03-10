@@ -3,11 +3,11 @@
   "productName": "novel-editor",
   "version": "0.1.0",
   "identifier": "com.lem.novel-editor",
-  "build": {
-    "beforeDevCommand": "npm run dev",
-    "devUrl": "http://localhost:1420",
-    "beforeBuildCommand": "npm run build",
-    "frontendDist": "../dist"
+"build": {
+  "beforeDevCommand": "npm run dev",
+  "beforeBuildCommand": "npm run build",
+  "devUrl": "http://localhost:1420",
+  "frontendDist": "../dist"
   },
   "app": {
     "windows": [
